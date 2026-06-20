@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlgoMerit — Pre-vetted senior engineers who passed a live technical interview</title>
+  <meta name="description" content="Stop screening. Get a ranked shortlist of senior developers who already passed a live, AI-proof technical interview. Verified skill, not self-reported." />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a33;
+      --ink: #e8ecf6;
+      --muted: #9aa6c4;
+      --brand: #5b8cff;
+      --brand2: #38d39f;
+      --line: #243156;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+    header { padding: 26px 0; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
+    .logo span { color: var(--brand2); }
+    .nav-cta { font-size: 14px; color: var(--muted); text-decoration: none; }
+
+    .hero { padding: 56px 0 40px; }
+    .pill {
+      display: inline-block; font-size: 12.5px; color: var(--brand2);
+      border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; margin-bottom: 22px;
+      background: rgba(56,211,159,0.06);
+    }
+    h1 { font-size: 42px; line-height: 1.12; letter-spacing: -0.03em; margin-bottom: 18px; }
+    h1 em { color: var(--brand); font-style: normal; }
+    .sub { font-size: 19px; color: var(--muted); max-width: 640px; }
+
+    .form-card {
+      margin-top: 34px; background: var(--panel); border: 1px solid var(--line);
+      border-radius: 16px; padding: 24px;
+    }
+    .form-card h3 { font-size: 17px; margin-bottom: 6px; }
+    .form-card p { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+    form { display: flex; gap: 10px; flex-wrap: wrap; }
+    input[type=email] {
+      flex: 1 1 260px; padding: 14px 16px; border-radius: 10px; border: 1px solid var(--line);
+      background: #0c1430; color: var(--ink); font-size: 15px;
+    }
+    input[type=email]:focus { outline: 2px solid var(--brand); border-color: transparent; }
+    button {
+      padding: 14px 22px; border: 0; border-radius: 10px; cursor: pointer;
+      background: linear-gradient(135deg, var(--brand), #6f7dff); color: white;
+      font-weight: 700; font-size: 15px;
+    }
+    button:hover { opacity: 0.93; }
+    .micro { font-size: 12.5px; color: var(--muted); margin-top: 12px; }
+
+    section { padding: 40px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 26px; letter-spacing: -0.02em; margin-bottom: 22px; }
+
+    .steps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .step { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+    .step .n { color: var(--brand2); font-weight: 800; font-size: 13px; letter-spacing: 0.04em; }
+    .step h4 { font-size: 16px; margin: 6px 0; }
+    .step p { font-size: 14px; color: var(--muted); }
+
+    .pain { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+    .pain ul { list-style: none; }
+    .pain li { padding: 8px 0 8px 26px; position: relative; font-size: 15px; color: var(--muted); }
+    .pain .bad li::before { content: "✕"; position: absolute; left: 0; color: #ff6b6b; }
+    .pain .good li::before { content: "✓"; position: absolute; left: 0; color: var(--brand2); }
+    .pain h4 { font-size: 15px; margin-bottom: 8px; }
+
+    footer { padding: 40px 0 60px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
+    a { color: var(--brand); }
+
+    @media (max-width: 640px) {
+      h1 { font-size: 32px; }
+      .steps, .pain { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Algo<span>Merit</span></div>
+      <a class="nav-cta" href="#signup">For recruiters →</a>
+    </header>
+
+    <div class="hero">
+      <span class="pill">● Now onboarding a first set of hiring teams</span>
+      <h1>Hire senior engineers who already <em>passed a live technical interview</em>.</h1>
+      <p class="sub">
+        Skip the resume pile and the take-homes nobody trusts anymore. AlgoMerit gives you a
+        ranked shortlist of senior developers whose skill is <strong>verified by a live,
+        AI-proof interview</strong> — not self-reported, not a quiz a bot can ace.
+      </p>
+
+      <div class="form-card" id="signup">
+        <h3>Get early access + the first shortlist free</h3>
+        <p>We're hand-selecting a small group of hiring teams. Tell us where to reach you.</p>
+        <!-- SETUP: create a free Formspree form at https://formspree.io and paste its endpoint below -->
+        <form action="https://formspree.io/f/mykqgkdj" method="POST"> 
+          <input type="email" name="email" placeholder="you@company.com" required />
+          <input type="hidden" name="_subject" value="AlgoMerit recruiter early-access signup" />
+          <button type="submit">Request access</button>
+        </form>
+        <p class="micro">No spam. We'll only email about early access. Unsubscribe anytime.</p>
+      </div>
+    </div>
+
+    <section>
+      <h2>Why hiring teams use AlgoMerit</h2>
+      <div class="pain">
+        <div>
+          <h4>Today's screening</h4>
+          <ul class="bad">
+            <li>Resumes and self-rated skills you can't trust</li>
+            <li>Take-homes & quizzes that AI now solves in seconds</li>
+            <li>Hours of interviews on candidates who can't actually code</li>
+            <li>Agencies charging 15–20% with little transparency</li>
+          </ul>
+        </div>
+        <div>
+          <h4>With AlgoMerit</h4>
+          <ul class="good">
+            <li>Every candidate passed a <strong>live</strong> technical interview</li>
+            <li>AI-proof by design — real-time, human-verified</li>
+            <li>Ranked by demonstrated skill, newest senior talent first</li>
+            <li>You only spend time on people who already cleared the bar</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step"><div class="n">STEP 1</div><h4>Proof of work</h4><p>Candidates connect GitHub and pass an automated code screen — a fast first filter.</p></div>
+        <div class="step"><div class="n">STEP 2</div><h4>Live peer interview</h4><p>A timed, recorded technical interview. Real-time problem solving — no place for AI to hide.</p></div>
+        <div class="step"><div class="n">STEP 3</div><h4>Expert verification</h4><p>Top performers are confirmed by a senior external interviewer. The rating is earned, not claimed.</p></div>
+        <div class="step"><div class="n">STEP 4</div><h4>You hire</h4><p>You get a ranked shortlist of verified senior engineers and reach out directly.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Be one of the first hiring teams</h2>
+      <p class="sub">Early partners get the first verified shortlist at no cost and shape what we build. 15 minutes to tell us what you actually need.</p>
+      <div class="form-card">
+        <form action="https://formspree.io/f/mykqgkdj" method="POST">
+          <input type="email" name="email" placeholder="you@company.com" required />
+          <input type="hidden" name="_subject" value="AlgoMerit recruiter early-access signup (footer)" />
+          <button type="submit">Request access</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      AlgoMerit — verified senior engineering talent. © 2026.<br />
+      Built for hiring teams tired of unverifiable skills.
+    </footer>
+  </div>
+</body>
+</html>
